@@ -1,0 +1,56 @@
+﻿restaurant_name,restaurant_group,group_confidence,group_reason,group_id
+Oscar Palace,fine_dining,0.65,Tên 'Palace' gợi ý mô hình nhà hàng/tiệc sang trọng.,0
+Lẩu chay Hoằng Đạt 2 (cs5),ERROR,0.0,'NoneType' object has no attribute 'strip',-1
+Yaki Quán,ERROR,0.0,'NoneType' object has no attribute 'strip',-1
+Nhà Hàng Sài Gòn 3,casual_dining,0.78,"Tên có 'Nhà Hàng' nhưng không có dấu hiệu buffet, cafe, lẩu/nướng hay chay nên phù hợp nhóm ăn tại chỗ thông thường.",1
+Nhà Hàng Hoa viên Tri Kỷ,casual_dining,0.78,"Tên có 'Nhà Hàng' và không có dấu hiệu buffet, cafe, chay hay lẩu/nướng nên phù hợp nhóm ăn tại chỗ thông thường.",1
+Diên Sanh Quán,casual_dining,0.55,"Tên quán không có từ khóa đặc thù như cafe, buffet, lẩu/nướng hay chay nên xếp mặc định vào casual_dining.",1
+Ẩm Thực 72-Nguyễn Sỹ Sách,casual_dining,0.72,"Tên quán dùng cụm 'Ẩm Thực' chung chung, không có dấu hiệu buffet, cafe, lẩu/nướng hay đồ ăn nhanh nên xếp mặc định vào casual_dining.",1
+Quán Mộc,casual_dining,0.65,"Tên quán không có từ khóa đặc thù như cafe, buffet, lẩu/nướng hay món ăn nhanh nên xếp mặc định vào nhóm ăn tại chỗ thông thường.",1
+Nhà Hàng Ẩm Thực Ao Cá,casual_dining,0.78,"Tên có 'Nhà Hàng Ẩm Thực' cho thấy mô hình nhà hàng ăn tại chỗ, không có dấu hiệu buffet, cafe hay lẩu nướng.",1
+Nhà Hàng Ẩm Thực Vườn Xanh,casual_dining,0.78,"Tên có 'Nhà Hàng Ẩm Thực' nhưng không có dấu hiệu buffet, cafe, chay hay lẩu/nướng nên phù hợp nhóm nhà hàng ăn tại chỗ thông thường.",1
+"Chit Chat at the Café, Equatorial Ho Chi Minh City",cafe_beverage,0.95,"Tên quán có từ khóa “Café”, cho thấy đồ uống/cà phê là sản phẩm chính.",5
+Nhà Hàng Phố 79 (chi nhánh 1),casual_dining,0.78,"Tên có 'Nhà Hàng' nhưng không có dấu hiệu buffet, cafe, lẩu/nướng hay fine dining nên phù hợp nhóm casual dining.",1
+The Long @ Times Square,fine_dining,0.8,"Tên quán có từ 'The' đi kèm với địa điểm sang trọng 'Times Square', gợi ý về một nhà hàng cao cấp.",0
+Nhà Hàng Phố 79,casual_dining,0.8,"Tên quán có chữ 'Nhà Hàng' và không có từ khóa đặc trưng cho các nhóm khác, gợi ý đây là nhà hàng phục vụ ăn uống thông thường.",1
+Nhà Hàng Hòn Đất - Quận Tân Phú,casual_dining,0.8,Tên quán có chữ 'Nhà Hàng' và không có từ khóa đặc trưng cho các nhóm khác.,1
+Bình Dân Quán,casual_dining,0.8,"Tên quán gợi ý sự phổ thông, phù hợp với nhóm khách hàng đông đảo, không quá cầu kỳ.",1
+Quán Mái Lá,casual_dining,0.8,"Tên quán gợi lên không gian dân dã, gần gũi, phù hợp với mô hình ăn uống tại chỗ thông thường.",1
+Bò Ba Lão,casual_dining,0.8,"Tên quán gợi ý món ăn chính là 'bò', thuộc nhóm nhà hàng thông thường.",1
+GoGi House Phan Huy Ích,specialty_interactive,0.9,Tên quán có 'GoGi House' thường là nhà hàng nướng Hàn Quốc.,2
+Hồ Sen Hồ Nhà,casual_dining,0.8,"Tên quán gợi ý một không gian ẩm thực Việt Nam truyền thống, phù hợp với mô hình nhà hàng thông thường.",1
+Kichi-Kichi Nguyễn Văn Quá,buffet,1.0,Tên quán có chứa 'Kichi-Kichi' là thương hiệu buffet nổi tiếng.,4
+Quán Đông Phương,casual_dining,0.8,"Tên quán mang tính địa phương, không có từ khóa rõ ràng, gợi ý là nhà hàng phục vụ món ăn Việt thông thường.",1
+MAGURO Studio,casual_dining,0.8,"Tên quán gợi ý về ẩm thực Nhật Bản (Maguro là cá ngừ trong tiếng Nhật), phù hợp với mô hình nhà hàng thông thường.",1
+Reflections Restaurant,fine_dining,0.8,"Tên quán có từ 'Restaurant' và mang sắc thái sang trọng, gợi ý về fine dining.",0
+The Lounge,fine_dining,0.7,"Tên quán có từ 'The Lounge' gợi ý không gian sang trọng, phục vụ đồ uống và món ăn nhẹ.",0
+Mì Cay Shin Bùi Xuân Phái,quick_service,0.8,"Tên quán có yếu tố 'Mì Cay' gợi ý món ăn nhanh, phổ biến.",3
+Nhà hàng ẨM THỰC SÂN VƯỜN,casual_dining,0.8,"Tên quán gợi ý không gian rộng rãi, thoáng đãng, phù hợp với việc thưởng thức ẩm thực đa dạng.",1
+Ẩm Thực Đảo Ngọc | Nhà hàng hải sản quận 12,casual_dining,0.9,"Tên quán gợi ý là nhà hàng hải sản, phục vụ món ăn đa dạng.",1
+Hệ thống Lẩu dê 404 Quận Tân Phú - Dương Đức Hiền,specialty_interactive,0.8,"Tên quán có chứa 'Lẩu dê', gợi ý hình thức ăn lẩu tại chỗ.",2
+Nhà Hàng Ẩm Thực Anh Em,casual_dining,0.8,"Tên quán có chữ 'Nhà Hàng' và không có từ khóa đặc trưng cho các nhóm khác, gợi ý đây là nhà hàng phục vụ món ăn đa dạng.",1
+Nhà Hàng Ốc Quyên 2,casual_dining,0.8,"Tên quán có 'Nhà Hàng' và đề cập đến món ăn chính là 'Ốc', phù hợp với mô tả nhà hàng phục vụ món ăn đặc sản.",1
+Quán Ăn Nhật Phương Trang,casual_dining,0.8,"Tên quán có yếu tố địa điểm và món ăn (Nhật), không có dấu hiệu rõ ràng cho các nhóm khác.",1
+Lẩu chay Hữu Duyên - cơ sở 5,diet_specific,1.0,Tên quán có chứa từ khóa 'chay' rõ ràng.,6
+Quán ăn ngon Sài Gòn,casual_dining,0.8,"Tên quán gợi ý là một địa điểm ăn uống thông thường, không có yếu tố đặc biệt nào khác.",1
+Cloud Nine Restaurant Sai Gon,fine_dining,0.8,"Tên quán có từ 'Restaurant' và mang sắc thái sang trọng, gợi ý về một trải nghiệm ẩm thực cao cấp.",0
+Vườn Nhà Nắng 322 Quán,casual_dining,0.8,"Tên quán gợi lên không gian thân thuộc, phù hợp với mô hình nhà hàng phục vụ ăn uống thông thường.",1
+Vo Roof,casual_dining,0.8,"Tên quán không có từ khóa rõ ràng, có thể là một nhà hàng phục vụ ăn uống thông thường.",1
+Quán Hoa Sứ ốc lẩu nướng,specialty_interactive,0.9,"Tên quán có chứa 'lẩu nướng', chỉ ra hình thức ăn tương tác.",2
+Trung Tâm Hội Nghị & Tiệc Cưới LE DONG PHUONG NGUYỄN VĂN QUÁ,fine_dining,0.9,Tên quán có chứa 'Hội Nghị & Tiệc Cưới' và tên riêng sang trọng.,0
+Nhà Hàng Hải Sản Rừng Tràm,casual_dining,0.9,"Tên quán có 'Nhà Hàng' và 'Hải Sản' gợi ý đây là nơi phục vụ món ăn tại chỗ, không quá sang trọng.",1
+KFC Đường Phạm Văn Chiêu TP Hồ Chí Minh,quick_service,0.99,"Tên quán là KFC, một chuỗi thức ăn nhanh nổi tiếng, phù hợp nhóm quick_service.",3
+Elisa Floating Restaurant,fine_dining,0.8,"Tên quán có yếu tố 'Restaurant' và 'Floating' gợi ý sự sang trọng, độc đáo.",0
+NHÀ HÀNG NGON,casual_dining,0.8,"Tên quán chung chung, không có từ khóa đặc trưng, gợi ý là nhà hàng phục vụ món ăn thông thường.",1
+Ốc đêm Chú Đỉnh 2 - 48 Phan Huy Ích - Tân Bình,casual_dining,0.8,Tên quán gợi ý món ăn đặc trưng (ốc) và không có yếu tố sang trọng hay phục vụ nhanh.,1
+Nhà hàng Thiên Đường,casual_dining,0.8,"Tên quán không có từ khóa rõ ràng, mang tính chung chung, gợi ý nhà hàng phục vụ đa dạng món ăn.",1
+Nhà Hàng Hầm Rượu Thằng Bờm,ERROR,0.0,"Error code: 402 - {'error': {'message': 'Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter",-1
+Yaki Yaki Yo - Buffet băng chuyền Nướng,ERROR,0.0,"Error code: 402 - {'error': {'message': 'Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter",-1
+Giang Ghẹ Tân Bình,ERROR,0.0,"Error code: 402 - {'error': {'message': 'Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter",-1
+ST25 by KOTO,ERROR,0.0,"Error code: 402 - {'error': {'message': 'Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter",-1
+Poke Sài Gòn,ERROR,0.0,"Error code: 402 - {'error': {'message': 'Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter",-1
+Nhà hàng Năm Lửa 15,ERROR,0.0,"Error code: 402 - {'error': {'message': 'Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter",-1
+Cyclo Resto,ERROR,0.0,"Error code: 402 - {'error': {'message': 'Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter",-1
+Buffet Đại Dương CN3,ERROR,0.0,"Error code: 402 - {'error': {'message': 'Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter",-1
+Banana Mama Rooftop Bar & Kitchen Saigon,ERROR,0.0,"Error code: 402 - {'error': {'message': 'Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter",-1
+Phở Phát Tài,ERROR,0.0,"Error code: 402 - {'error': {'message': 'Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter",-1
